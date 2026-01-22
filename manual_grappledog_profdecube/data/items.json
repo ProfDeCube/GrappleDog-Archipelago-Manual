@@ -1,6 +1,6 @@
 [
   {
-    "count": "280",
+    "count": "200",
     "name": "Gem",
     "category": [
       "Gems"
@@ -413,7 +413,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": "1",
@@ -421,7 +421,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": "1",
@@ -429,7 +429,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": "1",
@@ -437,7 +437,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": "1",
@@ -445,7 +445,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": "1",
@@ -453,7 +453,7 @@
     "category": [
       "Levels"
     ],
-    "progression_skip_balancing": true
+    "progression": true
   },
   {
     "count": 1,
@@ -488,11 +488,19 @@
     "progression": true
   },
   {
-    "count": "20",
+    "count": "75",
     "name": "Gem (Extra)",
     "category": [
       "Gems"
     ],
     "useful": true
+  },
+  {
+    "count": "25",
+    "name": "Gem (Filler)",
+    "category": [
+      "Gems"
+    ],
+    "filler": true
   }
 ]

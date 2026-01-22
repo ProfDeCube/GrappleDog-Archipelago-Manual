@@ -2904,5 +2904,45 @@
       "Misc"
     ],
     "requires": ""
+  },
+  {
+    "name": "Boomerang Bandit (Score 20000)",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Boomerang Bandit (Score 30000)",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Read The Credits",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Have A Nap",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Speedrun (1 Gold)",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
   }
 ]

@@ -1,0 +1,2908 @@
+[
+  {
+    "category": [
+      "Misc"
+    ],
+    "requires": "",
+    "name": "Pet The Dog",
+    "region": "Game"
+  },
+  {
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-1)",
+    "region": "Level 1-1"
+  },
+  {
+    "name": "Gem 2 (Level 1-1)",
+    "region": "Level 1-1",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-1)",
+    "region": "Level 1-1",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-1",
+    "name": "Gem 4 (Level 1-1)",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-1",
+    "name": "Gem 5 (Level 1-1)",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-1",
+    "name": "Fruit Gem 1 (Level 1-1)",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-1",
+    "name": "Fruit Gem 2 (Level 1-1)",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 1-1)",
+    "region": "Level 1-1",
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-1"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-1)",
+    "region": "Level 1-1"
+  },
+  {
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-2)",
+    "region": "Level 1-2"
+  },
+  {
+    "name": "Gem 2 (Level 1-2)",
+    "region": "Level 1-2",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-2)",
+    "region": "Level 1-2",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-2",
+    "name": "Gem 4 (Level 1-2)",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-2",
+    "name": "Gem 5 (Level 1-2)",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-2",
+    "name": "Fruit Gem 1 (Level 1-2)",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-2",
+    "name": "Fruit Gem 2 (Level 1-2)",
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-2"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-2)",
+    "region": "Level 1-2"
+  },
+  {
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-3)",
+    "region": "Level 1-3"
+  },
+  {
+    "name": "Gem 2 (Level 1-3)",
+    "region": "Level 1-3",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-3)",
+    "region": "Level 1-3",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-3",
+    "name": "Gem 4 (Level 1-3)",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-3",
+    "name": "Gem 5 (Level 1-3)",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-3",
+    "name": "Fruit Gem 1 (Level 1-3)",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-3",
+    "name": "Fruit Gem 2 (Level 1-3)",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 1-3)",
+    "region": "Level 1-3",
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-3"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-3)",
+    "region": "Level 1-3"
+  },
+  {
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-4)",
+    "region": "Level 1-4"
+  },
+  {
+    "name": "Gem 2 (Level 1-4)",
+    "region": "Level 1-4",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-4)",
+    "region": "Level 1-4",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-4",
+    "name": "Gem 4 (Level 1-4)",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-4",
+    "name": "Gem 5 (Level 1-4)",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-4",
+    "name": "Fruit Gem 1 (Level 1-4)",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-4",
+    "name": "Fruit Gem 2 (Level 1-4)",
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-4"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-4)",
+    "region": "Level 1-4"
+  },
+  {
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-5)",
+    "region": "Level 1-5"
+  },
+  {
+    "name": "Gem 2 (Level 1-5)",
+    "region": "Level 1-5",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-5)",
+    "region": "Level 1-5",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-5",
+    "name": "Gem 4 (Level 1-5)",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-5",
+    "name": "Gem 5 (Level 1-5)",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-5",
+    "name": "Fruit Gem 1 (Level 1-5)",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-5",
+    "name": "Fruit Gem 2 (Level 1-5)",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 1-5)",
+    "region": "Level 1-5",
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-5"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-5)",
+    "region": "Level 1-5"
+  },
+  {
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 1-B)",
+    "region": "Level 1-B"
+  },
+  {
+    "name": "Gem 2 (Level 1-B)",
+    "region": "Level 1-B",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 1-B)",
+    "region": "Level 1-B",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-B",
+    "name": "Gem 4 (Level 1-B)",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-B",
+    "name": "Gem 5 (Level 1-B)",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-B",
+    "name": "Fruit Gem 1 (Level 1-B)",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 1-B",
+    "name": "Fruit Gem 2 (Level 1-B)",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 1-B)",
+    "region": "Level 1-B",
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 1-B)",
+    "region": "Level 1-B"
+  },
+  {
+    "category": [
+      "Bonus 1-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 1-1)",
+    "region": "Bonus 1-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 1-1)",
+    "region": "Bonus 1-1",
+    "category": [
+      "Bonus 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 1-1)",
+    "region": "Bonus 1-1",
+    "category": [
+      "Bonus 1-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 1-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 1-2)",
+    "region": "Bonus 1-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 1-2)",
+    "region": "Bonus 1-2",
+    "category": [
+      "Bonus 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 1-2)",
+    "region": "Bonus 1-2",
+    "category": [
+      "Bonus 1-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 1-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 1-3)",
+    "region": "Bonus 1-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 1-3)",
+    "region": "Bonus 1-3",
+    "category": [
+      "Bonus 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 1-3)",
+    "region": "Bonus 1-3",
+    "category": [
+      "Bonus 1-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 1-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 1-4)",
+    "region": "Bonus 1-4"
+  },
+  {
+    "name": "Gem 2 (Bonus 1-4)",
+    "region": "Bonus 1-4",
+    "category": [
+      "Bonus 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 1-4)",
+    "region": "Bonus 1-4",
+    "category": [
+      "Bonus 1-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-1)",
+    "region": "Level 2-1"
+  },
+  {
+    "name": "Gem 2 (Level 2-1)",
+    "region": "Level 2-1",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-1)",
+    "region": "Level 2-1",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-1",
+    "name": "Gem 4 (Level 2-1)",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-1",
+    "name": "Gem 5 (Level 2-1)",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-1",
+    "name": "Fruit Gem 1 (Level 2-1)",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-1",
+    "name": "Fruit Gem 2 (Level 2-1)",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 2-1)",
+    "region": "Level 2-1",
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-1"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-1)",
+    "region": "Level 2-1"
+  },
+  {
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-2)",
+    "region": "Level 2-2"
+  },
+  {
+    "name": "Gem 2 (Level 2-2)",
+    "region": "Level 2-2",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-2)",
+    "region": "Level 2-2",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-2",
+    "name": "Gem 4 (Level 2-2)",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-2",
+    "name": "Gem 5 (Level 2-2)",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-2",
+    "name": "Fruit Gem 1 (Level 2-2)",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-2",
+    "name": "Fruit Gem 2 (Level 2-2)",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 2-2)",
+    "region": "Level 2-2",
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-2"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-2)",
+    "region": "Level 2-2"
+  },
+  {
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-3)",
+    "region": "Level 2-3"
+  },
+  {
+    "name": "Gem 2 (Level 2-3)",
+    "region": "Level 2-3",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-3)",
+    "region": "Level 2-3",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-3",
+    "name": "Gem 4 (Level 2-3)",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-3",
+    "name": "Gem 5 (Level 2-3)",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-3",
+    "name": "Fruit Gem 1 (Level 2-3)",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-3",
+    "name": "Fruit Gem 2 (Level 2-3)",
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-3"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-3)",
+    "region": "Level 2-3"
+  },
+  {
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-4)",
+    "region": "Level 2-4"
+  },
+  {
+    "name": "Gem 2 (Level 2-4)",
+    "region": "Level 2-4",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-4)",
+    "region": "Level 2-4",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-4",
+    "name": "Gem 4 (Level 2-4)",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-4",
+    "name": "Gem 5 (Level 2-4)",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-4",
+    "name": "Fruit Gem 1 (Level 2-4)",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-4",
+    "name": "Fruit Gem 2 (Level 2-4)",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 2-4)",
+    "region": "Level 2-4",
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-4"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-4)",
+    "region": "Level 2-4"
+  },
+  {
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-5)",
+    "region": "Level 2-5"
+  },
+  {
+    "name": "Gem 2 (Level 2-5)",
+    "region": "Level 2-5",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-5)",
+    "region": "Level 2-5",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-5",
+    "name": "Gem 4 (Level 2-5)",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-5",
+    "name": "Gem 5 (Level 2-5)",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-5",
+    "name": "Fruit Gem 1 (Level 2-5)",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-5",
+    "name": "Fruit Gem 2 (Level 2-5)",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 2-5)",
+    "region": "Level 2-5",
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-5"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-5)",
+    "region": "Level 2-5"
+  },
+  {
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 2-B)",
+    "region": "Level 2-B"
+  },
+  {
+    "name": "Gem 2 (Level 2-B)",
+    "region": "Level 2-B",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 2-B)",
+    "region": "Level 2-B",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-B",
+    "name": "Gem 4 (Level 2-B)",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-B",
+    "name": "Gem 5 (Level 2-B)",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-B",
+    "name": "Fruit Gem 1 (Level 2-B)",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 2-B",
+    "name": "Fruit Gem 2 (Level 2-B)",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 2-B)",
+    "region": "Level 2-B"
+  },
+  {
+    "category": [
+      "Bonus 2-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 2-1)",
+    "region": "Bonus 2-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 2-1)",
+    "region": "Bonus 2-1",
+    "category": [
+      "Bonus 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 2-1)",
+    "region": "Bonus 2-1",
+    "category": [
+      "Bonus 2-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 2-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 2-2)",
+    "region": "Bonus 2-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 2-2)",
+    "region": "Bonus 2-2",
+    "category": [
+      "Bonus 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 2-2)",
+    "region": "Bonus 2-2",
+    "category": [
+      "Bonus 2-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 2-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 2-3)",
+    "region": "Bonus 2-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 2-3)",
+    "region": "Bonus 2-3",
+    "category": [
+      "Bonus 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 2-3)",
+    "region": "Bonus 2-3",
+    "category": [
+      "Bonus 2-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 2-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 2-4)",
+    "region": "Bonus 2-4"
+  },
+  {
+    "name": "Gem 2 (Bonus 2-4)",
+    "region": "Bonus 2-4",
+    "category": [
+      "Bonus 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 2-4)",
+    "region": "Bonus 2-4",
+    "category": [
+      "Bonus 2-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-1)",
+    "region": "Level 3-1"
+  },
+  {
+    "name": "Gem 2 (Level 3-1)",
+    "region": "Level 3-1",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-1)",
+    "region": "Level 3-1",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-1",
+    "name": "Gem 4 (Level 3-1)",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-1",
+    "name": "Gem 5 (Level 3-1)",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-1",
+    "name": "Fruit Gem 1 (Level 3-1)",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-1",
+    "name": "Fruit Gem 2 (Level 3-1)",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 3-1)",
+    "region": "Level 3-1",
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-1"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-1)",
+    "region": "Level 3-1"
+  },
+  {
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-2)",
+    "region": "Level 3-2"
+  },
+  {
+    "name": "Gem 2 (Level 3-2)",
+    "region": "Level 3-2",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-2)",
+    "region": "Level 3-2",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-2",
+    "name": "Gem 4 (Level 3-2)",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-2",
+    "name": "Gem 5 (Level 3-2)",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-2",
+    "name": "Fruit Gem 1 (Level 3-2)",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-2",
+    "name": "Fruit Gem 2 (Level 3-2)",
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-2"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-2)",
+    "region": "Level 3-2"
+  },
+  {
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-3)",
+    "region": "Level 3-3"
+  },
+  {
+    "name": "Gem 2 (Level 3-3)",
+    "region": "Level 3-3",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-3)",
+    "region": "Level 3-3",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-3",
+    "name": "Gem 4 (Level 3-3)",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-3",
+    "name": "Gem 5 (Level 3-3)",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-3",
+    "name": "Fruit Gem 1 (Level 3-3)",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-3",
+    "name": "Fruit Gem 2 (Level 3-3)",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 3-3)",
+    "region": "Level 3-3",
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-3"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-3)",
+    "region": "Level 3-3"
+  },
+  {
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-4)",
+    "region": "Level 3-4"
+  },
+  {
+    "name": "Gem 2 (Level 3-4)",
+    "region": "Level 3-4",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-4)",
+    "region": "Level 3-4",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-4",
+    "name": "Gem 4 (Level 3-4)",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-4",
+    "name": "Gem 5 (Level 3-4)",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-4",
+    "name": "Fruit Gem 1 (Level 3-4)",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-4",
+    "name": "Fruit Gem 2 (Level 3-4)",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 3-4)",
+    "region": "Level 3-4",
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-4"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-4)",
+    "region": "Level 3-4"
+  },
+  {
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-5)",
+    "region": "Level 3-5"
+  },
+  {
+    "name": "Gem 2 (Level 3-5)",
+    "region": "Level 3-5",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-5)",
+    "region": "Level 3-5",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-5",
+    "name": "Gem 4 (Level 3-5)",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-5",
+    "name": "Gem 5 (Level 3-5)",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-5",
+    "name": "Fruit Gem 1 (Level 3-5)",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-5",
+    "name": "Fruit Gem 2 (Level 3-5)",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 3-5)",
+    "region": "Level 3-5",
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-5"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-5)",
+    "region": "Level 3-5"
+  },
+  {
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 3-B)",
+    "region": "Level 3-B"
+  },
+  {
+    "name": "Gem 2 (Level 3-B)",
+    "region": "Level 3-B",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 3-B)",
+    "region": "Level 3-B",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-B",
+    "name": "Gem 4 (Level 3-B)",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-B",
+    "name": "Gem 5 (Level 3-B)",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-B",
+    "name": "Fruit Gem 1 (Level 3-B)",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 3-B",
+    "name": "Fruit Gem 2 (Level 3-B)",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 3-B)",
+    "region": "Level 3-B"
+  },
+  {
+    "category": [
+      "Bonus 3-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 3-1)",
+    "region": "Bonus 3-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 3-1)",
+    "region": "Bonus 3-1",
+    "category": [
+      "Bonus 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 3-1)",
+    "region": "Bonus 3-1",
+    "category": [
+      "Bonus 3-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 3-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 3-2)",
+    "region": "Bonus 3-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 3-2)",
+    "region": "Bonus 3-2",
+    "category": [
+      "Bonus 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 3-2)",
+    "region": "Bonus 3-2",
+    "category": [
+      "Bonus 3-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 3-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 3-3)",
+    "region": "Bonus 3-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 3-3)",
+    "region": "Bonus 3-3",
+    "category": [
+      "Bonus 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 3-3)",
+    "region": "Bonus 3-3",
+    "category": [
+      "Bonus 3-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 3-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 3-4)",
+    "region": "Bonus 3-4"
+  },
+  {
+    "name": "Gem 2 (Bonus 3-4)",
+    "region": "Bonus 3-4",
+    "category": [
+      "Bonus 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 3-4)",
+    "region": "Bonus 3-4",
+    "category": [
+      "Bonus 3-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-1)",
+    "region": "Level 4-1"
+  },
+  {
+    "name": "Gem 2 (Level 4-1)",
+    "region": "Level 4-1",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-1)",
+    "region": "Level 4-1",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-1",
+    "name": "Gem 4 (Level 4-1)",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-1",
+    "name": "Gem 5 (Level 4-1)",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-1",
+    "name": "Fruit Gem 1 (Level 4-1)",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-1",
+    "name": "Fruit Gem 2 (Level 4-1)",
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-1"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-1)",
+    "region": "Level 4-1"
+  },
+  {
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-2)",
+    "region": "Level 4-2"
+  },
+  {
+    "name": "Gem 2 (Level 4-2)",
+    "region": "Level 4-2",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-2)",
+    "region": "Level 4-2",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-2",
+    "name": "Gem 4 (Level 4-2)",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-2",
+    "name": "Gem 5 (Level 4-2)",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-2",
+    "name": "Fruit Gem 1 (Level 4-2)",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-2",
+    "name": "Fruit Gem 2 (Level 4-2)",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 4-2)",
+    "region": "Level 4-2",
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-2"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-2)",
+    "region": "Level 4-2"
+  },
+  {
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-3)",
+    "region": "Level 4-3"
+  },
+  {
+    "name": "Gem 2 (Level 4-3)",
+    "region": "Level 4-3",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-3)",
+    "region": "Level 4-3",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-3",
+    "name": "Gem 4 (Level 4-3)",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-3",
+    "name": "Gem 5 (Level 4-3)",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-3",
+    "name": "Fruit Gem 1 (Level 4-3)",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-3",
+    "name": "Fruit Gem 2 (Level 4-3)",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 4-3)",
+    "region": "Level 4-3",
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-3"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-3)",
+    "region": "Level 4-3"
+  },
+  {
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-4)",
+    "region": "Level 4-4"
+  },
+  {
+    "name": "Gem 2 (Level 4-4)",
+    "region": "Level 4-4",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-4)",
+    "region": "Level 4-4",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-4",
+    "name": "Gem 4 (Level 4-4)",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-4",
+    "name": "Gem 5 (Level 4-4)",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-4",
+    "name": "Fruit Gem 1 (Level 4-4)",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-4",
+    "name": "Fruit Gem 2 (Level 4-4)",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 4-4)",
+    "region": "Level 4-4",
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-4"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-4)",
+    "region": "Level 4-4"
+  },
+  {
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-5)",
+    "region": "Level 4-5"
+  },
+  {
+    "name": "Gem 2 (Level 4-5)",
+    "region": "Level 4-5",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-5)",
+    "region": "Level 4-5",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-5",
+    "name": "Gem 4 (Level 4-5)",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-5",
+    "name": "Gem 5 (Level 4-5)",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-5",
+    "name": "Fruit Gem 1 (Level 4-5)",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-5",
+    "name": "Fruit Gem 2 (Level 4-5)",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 4-5)",
+    "region": "Level 4-5",
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-5"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-5)",
+    "region": "Level 4-5"
+  },
+  {
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 4-B)",
+    "region": "Level 4-B"
+  },
+  {
+    "name": "Gem 2 (Level 4-B)",
+    "region": "Level 4-B",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 4-B)",
+    "region": "Level 4-B",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-B",
+    "name": "Gem 4 (Level 4-B)",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-B",
+    "name": "Gem 5 (Level 4-B)",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-B",
+    "name": "Fruit Gem 1 (Level 4-B)",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 4-B",
+    "name": "Fruit Gem 2 (Level 4-B)",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 4-B)",
+    "region": "Level 4-B"
+  },
+  {
+    "category": [
+      "Bonus 4-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 4-1)",
+    "region": "Bonus 4-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 4-1)",
+    "region": "Bonus 4-1",
+    "category": [
+      "Bonus 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 4-1)",
+    "region": "Bonus 4-1",
+    "category": [
+      "Bonus 4-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 4-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 4-2)",
+    "region": "Bonus 4-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 4-2)",
+    "region": "Bonus 4-2",
+    "category": [
+      "Bonus 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 4-2)",
+    "region": "Bonus 4-2",
+    "category": [
+      "Bonus 4-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 4-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 4-3)",
+    "region": "Bonus 4-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 4-3)",
+    "region": "Bonus 4-3",
+    "category": [
+      "Bonus 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 4-3)",
+    "region": "Bonus 4-3",
+    "category": [
+      "Bonus 4-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 4-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 4-4)",
+    "region": "Bonus 4-4"
+  },
+  {
+    "name": "Gem 2 (Bonus 4-4)",
+    "region": "Bonus 4-4",
+    "category": [
+      "Bonus 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 4-4)",
+    "region": "Bonus 4-4",
+    "category": [
+      "Bonus 4-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-1)",
+    "region": "Level 5-1"
+  },
+  {
+    "name": "Gem 2 (Level 5-1)",
+    "region": "Level 5-1",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-1)",
+    "region": "Level 5-1",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-1",
+    "name": "Gem 4 (Level 5-1)",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-1",
+    "name": "Gem 5 (Level 5-1)",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-1",
+    "name": "Fruit Gem 1 (Level 5-1)",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-1",
+    "name": "Fruit Gem 2 (Level 5-1)",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 5-1)",
+    "region": "Level 5-1",
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-1"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-1)",
+    "region": "Level 5-1"
+  },
+  {
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-2)",
+    "region": "Level 5-2"
+  },
+  {
+    "name": "Gem 2 (Level 5-2)",
+    "region": "Level 5-2",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-2)",
+    "region": "Level 5-2",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-2",
+    "name": "Gem 4 (Level 5-2)",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-2",
+    "name": "Gem 5 (Level 5-2)",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-2",
+    "name": "Fruit Gem 1 (Level 5-2)",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-2",
+    "name": "Fruit Gem 2 (Level 5-2)",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 5-2)",
+    "region": "Level 5-2",
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-2"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-2)",
+    "region": "Level 5-2"
+  },
+  {
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-3)",
+    "region": "Level 5-3"
+  },
+  {
+    "name": "Gem 2 (Level 5-3)",
+    "region": "Level 5-3",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-3)",
+    "region": "Level 5-3",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-3",
+    "name": "Gem 4 (Level 5-3)",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-3",
+    "name": "Gem 5 (Level 5-3)",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-3",
+    "name": "Fruit Gem 1 (Level 5-3)",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-3",
+    "name": "Fruit Gem 2 (Level 5-3)",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 5-3)",
+    "region": "Level 5-3",
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-3"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-3)",
+    "region": "Level 5-3"
+  },
+  {
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-4)",
+    "region": "Level 5-4"
+  },
+  {
+    "name": "Gem 2 (Level 5-4)",
+    "region": "Level 5-4",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-4)",
+    "region": "Level 5-4",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-4",
+    "name": "Gem 4 (Level 5-4)",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-4",
+    "name": "Gem 5 (Level 5-4)",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-4",
+    "name": "Fruit Gem 1 (Level 5-4)",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-4",
+    "name": "Fruit Gem 2 (Level 5-4)",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 5-4)",
+    "region": "Level 5-4",
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-4"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-4)",
+    "region": "Level 5-4"
+  },
+  {
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-5)",
+    "region": "Level 5-5"
+  },
+  {
+    "name": "Gem 2 (Level 5-5)",
+    "region": "Level 5-5",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-5)",
+    "region": "Level 5-5",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-5",
+    "name": "Gem 4 (Level 5-5)",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-5",
+    "name": "Gem 5 (Level 5-5)",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-5",
+    "name": "Fruit Gem 1 (Level 5-5)",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-5",
+    "name": "Fruit Gem 2 (Level 5-5)",
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-5"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-5)",
+    "region": "Level 5-5"
+  },
+  {
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 5-B)",
+    "region": "Level 5-B"
+  },
+  {
+    "name": "Gem 2 (Level 5-B)",
+    "region": "Level 5-B",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 5-B)",
+    "region": "Level 5-B",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-B",
+    "name": "Gem 4 (Level 5-B)",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-B",
+    "name": "Gem 5 (Level 5-B)",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-B",
+    "name": "Fruit Gem 1 (Level 5-B)",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 5-B",
+    "name": "Fruit Gem 2 (Level 5-B)",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": "",
+    "name": "Level Complete (Level 5-B)",
+    "region": "Level 5-B"
+  },
+  {
+    "category": [
+      "Bonus 5-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 5-1)",
+    "region": "Bonus 5-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 5-1)",
+    "region": "Bonus 5-1",
+    "category": [
+      "Bonus 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 5-1)",
+    "region": "Bonus 5-1",
+    "category": [
+      "Bonus 5-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 5-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 5-2)",
+    "region": "Bonus 5-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 5-2)",
+    "region": "Bonus 5-2",
+    "category": [
+      "Bonus 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 5-2)",
+    "region": "Bonus 5-2",
+    "category": [
+      "Bonus 5-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 5-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 5-3)",
+    "region": "Bonus 5-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 5-3)",
+    "region": "Bonus 5-3",
+    "category": [
+      "Bonus 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 5-3)",
+    "region": "Bonus 5-3",
+    "category": [
+      "Bonus 5-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 5-4"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 5-4)",
+    "region": "Bonus 5-4"
+  },
+  {
+    "name": "Gem 2 (Bonus 5-4)",
+    "region": "Bonus 5-4",
+    "category": [
+      "Bonus 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 5-4)",
+    "region": "Bonus 5-4",
+    "category": [
+      "Bonus 5-4"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 6-1)",
+    "region": "Level 6-1"
+  },
+  {
+    "name": "Gem 2 (Level 6-1)",
+    "region": "Level 6-1",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 6-1)",
+    "region": "Level 6-1",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-1",
+    "name": "Gem 4 (Level 6-1)",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-1",
+    "name": "Gem 5 (Level 6-1)",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-1",
+    "name": "Fruit Gem 1 (Level 6-1)",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-1",
+    "name": "Fruit Gem 2 (Level 6-1)",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 6-1)",
+    "region": "Level 6-1",
+    "category": [
+      "Level 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 6-2)",
+    "region": "Level 6-2"
+  },
+  {
+    "name": "Gem 2 (Level 6-2)",
+    "region": "Level 6-2",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 6-2)",
+    "region": "Level 6-2",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-2",
+    "name": "Gem 4 (Level 6-2)",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-2",
+    "name": "Gem 5 (Level 6-2)",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-2",
+    "name": "Fruit Gem 1 (Level 6-2)",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-2",
+    "name": "Fruit Gem 2 (Level 6-2)",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 6-2)",
+    "region": "Level 6-2",
+    "category": [
+      "Level 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Level 6-3)",
+    "region": "Level 6-3"
+  },
+  {
+    "name": "Gem 2 (Level 6-3)",
+    "region": "Level 6-3",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Level 6-3)",
+    "region": "Level 6-3",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-3",
+    "name": "Gem 4 (Level 6-3)",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-3",
+    "name": "Gem 5 (Level 6-3)",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-3",
+    "name": "Fruit Gem 1 (Level 6-3)",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "region": "Level 6-3",
+    "name": "Fruit Gem 2 (Level 6-3)",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Bonus Coin (Level 6-3)",
+    "region": "Level 6-3",
+    "category": [
+      "Level 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 6-1"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 6-1)",
+    "region": "Bonus 6-1"
+  },
+  {
+    "name": "Gem 2 (Bonus 6-1)",
+    "region": "Bonus 6-1",
+    "category": [
+      "Bonus 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 6-1)",
+    "region": "Bonus 6-1",
+    "category": [
+      "Bonus 6-1"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 6-2"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 6-2)",
+    "region": "Bonus 6-2"
+  },
+  {
+    "name": "Gem 2 (Bonus 6-2)",
+    "region": "Bonus 6-2",
+    "category": [
+      "Bonus 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 6-2)",
+    "region": "Bonus 6-2",
+    "category": [
+      "Bonus 6-2"
+    ],
+    "requires": ""
+  },
+  {
+    "category": [
+      "Bonus 6-3"
+    ],
+    "requires": "",
+    "name": "Gem 1 (Bonus 6-3)",
+    "region": "Bonus 6-3"
+  },
+  {
+    "name": "Gem 2 (Bonus 6-3)",
+    "region": "Bonus 6-3",
+    "category": [
+      "Bonus 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Gem 3 (Bonus 6-3)",
+    "region": "Bonus 6-3",
+    "category": [
+      "Bonus 6-3"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Beat REX",
+    "region": "Level 1-B",
+    "victory": false,
+    "category": [
+      "Level 1-B"
+    ],
+    "requires": "",
+    "place_item": [
+      "Gadget 1"
+    ]
+  },
+  {
+    "victory": false,
+    "name": "Beat TANK",
+    "region": "Level 2-B",
+    "category": [
+      "Level 2-B"
+    ],
+    "requires": "",
+    "place_item": [
+      "Gadget 2"
+    ]
+  },
+  {
+    "victory": false,
+    "name": "Beat FACE",
+    "region": "Level 3-B",
+    "category": [
+      "Level 3-B"
+    ],
+    "requires": "",
+    "place_item": [
+      "Gadget 3"
+    ]
+  },
+  {
+    "victory": false,
+    "name": "Beat DRGN",
+    "region": "Level 4-B",
+    "category": [
+      "Level 4-B"
+    ],
+    "requires": "",
+    "place_item": [
+      "Gadget 4"
+    ]
+  },
+  {
+    "victory": false,
+    "name": "Beat MECH",
+    "region": "Level 5-B",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": "|Gadget 1| AND |Gadget 2| AND |Gadget 3| AND |Gadget 4|"
+  },
+  {
+    "name": "Defeat NUL",
+    "victory": true,
+    "region": "Level 5-B",
+    "category": [
+      "Level 5-B"
+    ],
+    "requires": "|Gadget 1| AND |Gadget 2| AND |Gadget 3| AND |Gadget 4|"
+  },
+  {
+    "name": "Boomerang Bandit (Score 10000)",
+    "region": "Game",
+    "category": [
+      "Misc"
+    ],
+    "requires": ""
+  }
+]
